@@ -1,0 +1,13 @@
+{
+  "name": "book-tracker-mock-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared mock REST API for both Book Tracker apps (React and Angular), so behavior is byte-for-byte identical.",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3001",
+    "reset": "node -e \"require('fs').copyFileSync('db.seed.json','db.json'); console.log('db.json reset from db.seed.json')\""
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
